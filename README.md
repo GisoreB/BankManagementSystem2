@@ -120,6 +120,12 @@ BankManagementSystem/
 ```
 ---
 
-## 👤 Author
-
-**Stivan Pashaliev** — [linkedin.com/in/stivan-pashaliev](https://linkedin.com/in/stivan-pashaliev) · [github.com/stivanpashaliev](https://github.com/stivanpashaliev)
+## 👤 Screenshots
+<img width="1914" height="952" alt="Screenshot 2026-06-27 082638" src="https://github.com/user-attachments/assets/76e07608-ba9b-4c95-8350-f423a3285cb6" />
+<img width="1919" height="975" alt="Screenshot 2026-06-27 082748" src="https://github.com/user-attachments/assets/711f1dc0-ec4b-42b9-baa6-819ae77005d2" />
+<img width="1919" height="972" alt="Screenshot 2026-06-27 082805" src="https://github.com/user-attachments/assets/1442912c-e0cb-4f8a-9415-8ef4602904cd" />
+<img width="1917" height="968" alt="Screenshot 2026-06-27 083154" src="https://github.com/user-attachments/assets/e2b9db23-7cbb-4cf7-8320-1a4ea6ed56e2" />
+<img width="1920" height="1080" alt="Screenshot 2026-06-27 085015" src="https://github.com/user-attachments/assets/3c574fec-cb9e-46e2-ad3f-d3fbf920f277" />
+<img width="1920" height="1080" alt="Screenshot 2026-06-27 085527" src="https://github.com/user-attachments/assets/1094acfd-b821-4e14-a78a-e24c57eb0cba" />
+<img width="1920" height="1080" alt="Screenshot 2026-06-27 100523" src="https://github.com/user-attachments/assets/542f2db9-cde9-4686-aaa7-7035d6c569fb" />
+<img width="1919" height="829" alt="Screenshot 2026-06-27 082619" src="https://github.com/user-attachments/assets/5168016b-3a23-43e0-8eb8-64e0ec405ed4" />
